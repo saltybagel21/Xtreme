@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #121417;
+  --color-charcoal-light: #1A1D21;
+  --color-graphite: #272A30;
+  --color-offwhite: #F5F7F9;
+  --color-warmwhite: #FAFAFA;
+  --color-steel: #868C96;
+  --color-teal: #1F83A2;
+  --color-teal-light: #2A9ABF;
+
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-warmwhite);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-teal) 28%, white);
+  color: var(--color-charcoal);
+}
